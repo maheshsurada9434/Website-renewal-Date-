@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:41:55.981Z",
+ "generated": "2026-12-08T03:29:47.766Z",
  "count": 4,
  "results": [
   {
@@ -8,7 +8,7 @@
    "expires": "2027-01-13T00:12:14Z",
    "created": "2001-01-13T00:12:14.754Z",
    "updated": "2026-08-12T08:47:19.41Z",
-   "daysLeft": 36,
+   "daysLeft": 35,
    "status": [
     "client delete prohibited",
     "client transfer prohibited",
@@ -67,7 +67,7 @@
    "expires": "2028-10-09T18:20:50Z",
    "created": "2007-10-09T18:20:50Z",
    "updated": "2026-09-07T09:22:52Z",
-   "daysLeft": 672,
+   "daysLeft": 671,
    "status": [
     "client delete prohibited",
     "client transfer prohibited",
@@ -102,7 +102,7 @@
    "expires": "2029-09-21T03:15:29.723Z",
    "created": "2026-09-21T03:15:29.723Z",
    "updated": "2026-09-26T03:16:20.272Z",
-   "daysLeft": 1018,
+   "daysLeft": 1017,
    "status": [
     "client transfer prohibited"
    ],
