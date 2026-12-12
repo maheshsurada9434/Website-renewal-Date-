@@ -1,37 +1,7 @@
 {
- "generated": "2026-12-12T07:03:37.687Z",
+ "generated": "2026-12-12T16:58:16.887Z",
  "count": 4,
  "results": [
-  {
-   "domain": "wikipedia.org",
-   "found": true,
-   "expires": "2027-01-13T00:12:14Z",
-   "created": "2001-01-13T00:12:14.754Z",
-   "updated": "2026-08-12T08:47:19.41Z",
-   "daysLeft": 31,
-   "status": [
-    "client delete prohibited",
-    "client transfer prohibited",
-    "client update prohibited"
-   ],
-   "nameservers": [
-    "ns0.wikimedia.org",
-    "ns1.wikimedia.org",
-    "ns2.wikimedia.org"
-   ],
-   "host": "",
-   "registrar": {
-    "name": "MarkMonitor Inc.",
-    "ianaId": "292",
-    "abuseEmail": "abusecomplaints@markmonitor.com",
-    "url": "https://rdap.markmonitor.com/rdap/"
-   },
-   "ageYears": 25,
-   "phase": "watch",
-   "dropEstimate": "",
-   "checkedVia": "https://rdap.publicinterestregistry.org/rdap/",
-   "quality": 8
-  },
   {
    "domain": "example.com",
    "found": true,
@@ -60,6 +30,37 @@
    "dropEstimate": "",
    "checkedVia": "https://rdap.verisign.com/com/v1/",
    "quality": 10
+  },
+  {
+   "domain": "wikipedia.org",
+   "found": true,
+   "expires": "2028-01-13T00:12:14Z",
+   "created": "2001-01-13T00:12:14.754Z",
+   "updated": "2026-12-12T09:30:17.67Z",
+   "daysLeft": 396,
+   "status": [
+    "client delete prohibited",
+    "client transfer prohibited",
+    "client update prohibited",
+    "renew period"
+   ],
+   "nameservers": [
+    "ns0.wikimedia.org",
+    "ns1.wikimedia.org",
+    "ns2.wikimedia.org"
+   ],
+   "host": "",
+   "registrar": {
+    "name": "MarkMonitor Inc.",
+    "ianaId": "292",
+    "abuseEmail": "abusecomplaints@markmonitor.com",
+    "url": "https://rdap.markmonitor.com/rdap/"
+   },
+   "ageYears": 25,
+   "phase": "active",
+   "dropEstimate": "",
+   "checkedVia": "https://rdap.publicinterestregistry.org/rdap/",
+   "quality": 8
   },
   {
    "domain": "github.com",
