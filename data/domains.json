@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:31:09.472Z",
+ "generated": "2026-12-17T18:59:17.632Z",
  "count": 4,
  "results": [
   {
@@ -36,13 +36,12 @@
    "found": true,
    "expires": "2028-01-13T00:12:14Z",
    "created": "2001-01-13T00:12:14.754Z",
-   "updated": "2026-12-12T09:30:17.67Z",
+   "updated": "2026-12-17T09:30:31.483Z",
    "daysLeft": 391,
    "status": [
     "client delete prohibited",
     "client transfer prohibited",
-    "client update prohibited",
-    "renew period"
+    "client update prohibited"
    ],
    "nameservers": [
     "ns0.wikimedia.org",
@@ -68,7 +67,7 @@
    "expires": "2028-10-09T18:20:50Z",
    "created": "2007-10-09T18:20:50Z",
    "updated": "2026-09-07T09:22:52Z",
-   "daysLeft": 662,
+   "daysLeft": 661,
    "status": [
     "client delete prohibited",
     "client transfer prohibited",
